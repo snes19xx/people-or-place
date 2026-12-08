@@ -1,0 +1,1 @@
+This repository contains the final term paper and accompanying Jupyter Notebook analysis for **JPG1170H: Statistical Testing and Analysis** at the University of Toronto, completed as part of my MScPl program.
