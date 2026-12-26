@@ -1,0 +1,4 @@
+,Chi-square,df,Sig.
+Breusch-Pagan,12.373705972067114,1,<.001
+Koenker (modified BP),11.413818413118204,1,<.001
+White,66.60229406724756,44,.015

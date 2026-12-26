@@ -1,0 +1,6 @@
+,adjusted R2
+people only (M3 - M2),0.025332741494814237
+place only (M3 - M1),0.109256558839956
+shared by people and place (M1 + M2 - M3 - M0),0.5260450996451168
+control alone (M0),0.11129516648260751
+unexplained (1 - M3),0.22807043353750545
